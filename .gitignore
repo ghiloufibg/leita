@@ -2,3 +2,4 @@ claudedocs/
 target/
 .idea/
 *.log
+/data/
